@@ -1,0 +1,4 @@
+wwwroot\app.css
+wwwroot\index.html
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640\wwwroot\app.css
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640\wwwroot\index.html
