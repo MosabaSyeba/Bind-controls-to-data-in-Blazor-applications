@@ -2,3 +2,11 @@ C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\ob
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Shared\obj\Debug\net9.0\staticwebassets.build.json
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Shared\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Shared\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Shared\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Shared\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Shared\obj\Debug\net9.0\staticwebassets.build.json

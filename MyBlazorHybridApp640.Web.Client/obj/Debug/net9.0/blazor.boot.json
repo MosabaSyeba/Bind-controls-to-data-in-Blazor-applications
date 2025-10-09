@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "MyBlazorHybridApp640.Web.Client",
   "resources": {
-    "hash": "sha256-yXE8lWYvBPt55Ot+bDdQn/h6Hy0o6Evt9WNYV5/tvLA=",
+    "hash": "sha256-bhqonBvvZm0kCkIjeTBgMyV4kbMXqHA9MZVODCJoJrs=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Authorization.n7we7nbch1.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.waskkzx0nn.wasm": "Microsoft.AspNetCore.Components.wasm",
@@ -201,10 +201,10 @@
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
-      "MyBlazorHybridApp640.Shared.6c36q40ivv.wasm": "MyBlazorHybridApp640.Shared.wasm",
-      "MyBlazorHybridApp640.Shared.m06355l6zh.pdb": "MyBlazorHybridApp640.Shared.pdb",
-      "MyBlazorHybridApp640.Web.Client.0yoi5p94tp.wasm": "MyBlazorHybridApp640.Web.Client.wasm",
-      "MyBlazorHybridApp640.Web.Client.s514720ge3.pdb": "MyBlazorHybridApp640.Web.Client.pdb"
+      "MyBlazorHybridApp640.Shared.0z5jjyojeq.wasm": "MyBlazorHybridApp640.Shared.wasm",
+      "MyBlazorHybridApp640.Shared.459rq40dsu.pdb": "MyBlazorHybridApp640.Shared.pdb",
+      "MyBlazorHybridApp640.Web.Client.n536ob6esp.wasm": "MyBlazorHybridApp640.Web.Client.wasm",
+      "MyBlazorHybridApp640.Web.Client.rku9wwc7yz.pdb": "MyBlazorHybridApp640.Web.Client.pdb"
     },
     "jsModuleNative": {
       "dotnet.native.9ih887ebfz.js": "sha256-oS7IRiQoVt9ThQ7Y2UM3XoeY0JqPD02cg9IvRdufn2w="
@@ -414,12 +414,12 @@
       "WindowsBase.vy2l5u79y6.wasm": "sha256-ufB9Mo5joMyUs3DzXWWBFFIZNEVrt6h9N5stYB6Oln4=",
       "mscorlib.xd6mv31d55.wasm": "sha256-1YSLR2eZt3ceALFV//vZUF2AloxVil3VlrW1zZYPSEI=",
       "netstandard.kaml52uspo.wasm": "sha256-HLEwBpLfzKw2/zGSVzHzFJxznCkt/WIjahrziiMrOpA=",
-      "MyBlazorHybridApp640.Shared.6c36q40ivv.wasm": "sha256-ZsAUeL0NlkR5G7O+JLCxTsIVjMGfzH9Yc3fnta/H09U=",
-      "MyBlazorHybridApp640.Web.Client.0yoi5p94tp.wasm": "sha256-yAfJryC7ZJ1CmrbikJLGnT3E7Du7FvDjw6RXC7amnqg="
+      "MyBlazorHybridApp640.Shared.0z5jjyojeq.wasm": "sha256-/J/c4Y1gm+VWXwKE+aqT+eufjm5jrjDU4cICV6kWn7g=",
+      "MyBlazorHybridApp640.Web.Client.n536ob6esp.wasm": "sha256-habtfmemRbz1HtDDr9ujINL2iYRl/se6Abq7YHXV0Ck="
     },
     "pdb": {
-      "MyBlazorHybridApp640.Shared.m06355l6zh.pdb": "sha256-Nmrw5rPL54ozN0YzgkTvNFxcxBmZbh5tE2NVr2n17zM=",
-      "MyBlazorHybridApp640.Web.Client.s514720ge3.pdb": "sha256-4I35PgocasFQa1HkHzn8dg1bngzepqknfBOTc9+uCDo="
+      "MyBlazorHybridApp640.Shared.459rq40dsu.pdb": "sha256-CJFlzvsdIu51VDzufeL/BwOWxuk3Fk7UMSPlzyzeX4Q=",
+      "MyBlazorHybridApp640.Web.Client.rku9wwc7yz.pdb": "sha256-9dwJBblYNADcA7hqn9gy+wTlsYbcNh1e+TdO0N2hXUI="
     }
   },
   "cacheBootResources": true,

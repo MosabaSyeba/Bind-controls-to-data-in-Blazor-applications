@@ -56,6 +56,7 @@ C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazorHybridApp640.Web.AssemblyInfo.cs
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazorHybridApp640.Web.csproj.CoreCompileInputs.cache
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazorHybridApp640.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazorHybridApp640.Web.sourcelink.json
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
@@ -65,10 +66,10 @@ C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\staticwebassets.build.json.cache
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\staticwebassets.development.json
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazor.7DBDD417.Up2Date
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazorHybridApp640.Web.dll
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\refint\MyBlazorHybridApp640.Web.dll
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazorHybridApp640.Web.pdb
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\MyBlazorHybridApp640.Web.genruntimeconfig.cache
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\ref\MyBlazorHybridApp640.Web.dll
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
