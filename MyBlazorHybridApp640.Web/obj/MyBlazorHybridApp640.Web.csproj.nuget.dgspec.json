@@ -4,6 +4,107 @@
     "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Web\\MyBlazorHybridApp640.Web.csproj": {}
   },
   "projects": {
+    "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Backend\\MyBlazorHybridApp640.Backend.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Backend\\MyBlazorHybridApp640.Backend.csproj",
+        "projectName": "MyBlazorHybridApp640.Backend",
+        "projectPath": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Backend\\MyBlazorHybridApp640.Backend.csproj",
+        "packagesPath": "C:\\Users\\Asus\\.nuget\\packages\\",
+        "outputPath": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Backend\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Asus\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\MyBlazorHybridApp640.Shared.csproj": {
+                "projectPath": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\MyBlazorHybridApp640.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            },
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
     "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\MyBlazorHybridApp640.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
@@ -204,6 +305,12 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
+              "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Backend\\MyBlazorHybridApp640.Backend.csproj": {
+                "projectPath": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Backend\\MyBlazorHybridApp640.Backend.csproj"
+              },
+              "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\MyBlazorHybridApp640.Shared.csproj": {
+                "projectPath": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\MyBlazorHybridApp640.Shared.csproj"
+              },
               "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Web.Client\\MyBlazorHybridApp640.Web.Client.csproj": {
                 "projectPath": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Web.Client\\MyBlazorHybridApp640.Web.Client.csproj"
               }
@@ -229,6 +336,10 @@
             "Microsoft.AspNetCore.Components.WebAssembly.Server": {
               "target": "Package",
               "version": "[9.0.5, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[9.0.9, )"
             }
           },
           "imports": [

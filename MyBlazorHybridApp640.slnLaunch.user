@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "MyBlazorHybridApp640.Web\\MyBlazorHybridApp640.Web.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "MyBlazorHybridApp640.Backend\\MyBlazorHybridApp640.Backend.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

@@ -2,21 +2,24 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace BlazingPizza
+namespace MyBlazorHybridApp640.Shared.Models
 {
     public class Order
     {
         public int OrderId { get; set; }
 
-        public string UserId { get; set; }
+        // FIX: Menggunakan 'required' untuk mengatasi peringatan nullability CS8618
+        public required string UserId { get; set; }
 
         public DateTime CreatedTime { get; set; }
 
-        public Address DeliveryAddress { get; set; } = new Address();
+        // FIX: Menggunakan 'required'
+        public required Address DeliveryAddress { get; set; }
 
-        public List<Pizza> Pizzas { get; set; } = new List<Pizza>();
+        // FIX: Menggunakan sintaks inisialisasi collection yang disederhanakan (new())
+        public List<Pizza> Pizzas { get; set; } = new();
 
-        public decimal GetTotalPrice() => Pizzas.Sum(p => p.GetTotalPrice());
+        public double GetTotalPrice() => Pizzas.Sum(p => p.GetTotalPrice());
 
         public string GetFormattedTotalPrice() => GetTotalPrice().ToString("0.00");
     }

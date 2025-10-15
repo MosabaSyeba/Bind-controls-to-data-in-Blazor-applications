@@ -4,6 +4,8 @@ using MyBlazorHybridApp640.Web.Client.Services;
 
 var builder = WebAssemblyHostBuilder.CreateDefault(args);
 
+// Hapus blok HttpClient. Blazor WASM Hosted akan menanganinya secara otomatis.
+
 // Add device-specific services used by the MyBlazorHybridApp640.Shared project
 builder.Services.AddSingleton<IFormFactor, FormFactor>();
 

@@ -147,19 +147,19 @@ form {
     padding-left: 0;
 }
 
-    .pizza-cards > li {
-        height: 10rem;
-        position: relative;
-        background-size: cover;
-        border-radius: 0.5rem;
-        list-style-type: none;
-        box-shadow: 0 3px 4px rgba(0,0,0,0.4);
-        transition: 0.1s ease-out;
-    }
+.pizza-card {
+    height: 10rem;
+    position: relative;
+    background-size: cover;
+    border-radius: 0.5rem;
+    /* list-style-type: none; <-- Hapus baris ini */
+    box-shadow: 0 3px 4px rgba(0,0,0,0.4);
+    transition: 0.1s ease-out;
+}
 
-        .pizza-cards > li:hover {
-            transform: scale(1.02);
-        }
+    .pizza-card:hover { /* Ganti juga di sini */
+        transform: scale(1.02);
+    }
 
 .pizza-info {
     border-radius: 0.5rem;

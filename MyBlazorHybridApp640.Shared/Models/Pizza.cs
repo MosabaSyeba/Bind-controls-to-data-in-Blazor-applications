@@ -1,7 +1,9 @@
-﻿using System.Collections.Generic;
+﻿using BlazingPizza;
+using System.Collections.Generic;
 using System.Linq;
 
-namespace BlazingPizza
+// GANTI "BlazingPizza" dengan namespace yang sesuai dengan struktur folder Anda.
+namespace MyBlazorHybridApp640.Shared.Models
 {
     /// <summary>
     /// Represents a customized pizza as part of an order
@@ -16,20 +18,26 @@ namespace BlazingPizza
 
         public int OrderId { get; set; }
 
-        public PizzaSpecial Special { get; set; }
+        // Peringatan hilang: Properti Special harus dijamin tidak null saat constructor keluar.
+        // Kita gunakan operator '!' (null-forgiving operator) untuk memberitahu compiler bahwa ini
+        // akan diinisialisasi atau dijamin ada nanti dalam siklus hidup aplikasi.
+        // Opsi yang lebih umum di model Blazor awal adalah:
+        public PizzaSpecial Special { get; set; } = default!;
 
         public int SpecialId { get; set; }
 
         public int Size { get; set; }
 
-        public List<PizzaTopping> Toppings { get; set; }
+        // Peringatan hilang: Menginisialisasi list dengan list kosong
+        public List<PizzaTopping> Toppings { get; set; } = new();
 
-        public decimal GetBasePrice()
+        public double GetBasePrice()
         {
-            return ((decimal)Size / (decimal)DefaultSize) * Special.BasePrice;
+            return ((double)Size / (double)DefaultSize) * Special.BasePrice;
         }
 
-        public decimal GetTotalPrice()
+        // Perhitungan harga total akan diperbarui nanti di modul
+        public double GetTotalPrice()
         {
             return GetBasePrice();
         }

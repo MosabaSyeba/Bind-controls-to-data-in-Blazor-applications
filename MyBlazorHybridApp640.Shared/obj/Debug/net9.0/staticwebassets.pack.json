@@ -89,38 +89,6 @@
       "PackagePath": "staticwebassets\\img\\pizza-slice.svg"
     },
     {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\bacon.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\bacon.jpg"
-    },
-    {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\brit.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\brit.jpg"
-    },
-    {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\cheese.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\cheese.jpg"
-    },
-    {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\margherita.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\margherita.jpg"
-    },
-    {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\meaty.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\meaty.jpg"
-    },
-    {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\mushroom.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\mushroom.jpg"
-    },
-    {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\pepperoni.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\pepperoni.jpg"
-    },
-    {
-      "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\pizzas\\salad.jpg",
-      "PackagePath": "staticwebassets\\img\\pizzas\\salad.jpg"
-    },
-    {
       "Id": "C:\\PemrogramanMobile_640\\MyBlazorHybridApp640\\MyBlazorHybridApp640.Shared\\wwwroot\\img\\user.svg",
       "PackagePath": "staticwebassets\\img\\user.svg"
     },

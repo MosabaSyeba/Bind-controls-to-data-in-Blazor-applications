@@ -1,41 +1,56 @@
-﻿@page "/home"
-@using BlazingPizza
-
-<h1>Blazing Pizzas!</h1>
+﻿@page "/"
+@page "/home"
+@using MyBlazorHybridApp640.Shared.Models
+@inject HttpClient Http
 
 <div class="main">
-	<h1>Blazing Pizzas</h1>
-	<ul class="pizza-cards">
-		@if (specials != null)
-		{
-			@foreach (var special in specials)
-			{
-				<li style="background-image: url('@special.ImageUrl')">
-					I
-					<div class="pizza-info">
-						<span class="title">@special.Name</span>
-						@special. Description
-						<span class="price">@special.GetFormattedBasePrice()</span>
-					</div>
-				</li>
-			}
-		}
-	</ul>
+    <h1>Blazing Pizzas!</h1>
+    <br />
+
+    <div class="pizza-cards">
+        @if (specials == null)
+        {
+            <p><em>Loading...</em></p>
+        }
+        else
+        {
+            @foreach (var special in specials)
+            {
+                <div class="pizza-card" style="background-image: url('@special.ImageUrl');"
+                     @onclick="() => ShowConfigureDialog(special)">
+                    <div class="pizza-info">
+                        <span class="title">@special.Name</span>
+                        <p>@special.Description</p>
+                    </div>
+
+                    <span class="price">£@special.BasePrice.ToString("0.00")</span>
+                </div>
+            }
+        }
+    </div>
 </div>
 
 @code {
-	List<PizzaSpecial> specials = new();
+    private List<PizzaSpecial>? specials;
+    private PizzaSpecial? configuringSpecial;
 
-	protected override void OnInitialized()
-	{
-		specials.AddRange(new List<PizzaSpecial>
-		{
-			new PizzaSpecial { Name = "The Baconatorizor", BasePrice = 11.99M, Description = "It has EVERY kind of bacon", ImageUrl = "img/pizzas/bacon.jpg" },
-			new PizzaSpecial { Name = "Buffalo Chicken", BasePrice = 12.75M, Description = "Spicy chicken, hot sauce, and blue cheese, guaranteed to warm you up", ImageUrl = "img/pizzas/meaty.jpg" },
-			new PizzaSpecial { Name = "Veggie Delight", BasePrice = 11.50M, Description = "It's like salad, but on a pizza", ImageUrl = "img/pizzas/salad.jpg" },
-			new PizzaSpecial { Name = "Margherita", BasePrice = 9.99M, Description = "Traditional Italian pizza with tomatoes and basil", ImageUrl = "img/pizzas/margherita.jpg" },
-			new PizzaSpecial { Name = "Basic Cheese Pizza", BasePrice = 11.99M, Description = "It's cheesy and delicious. Why wouldn't you want one?", ImageUrl = "img/pizzas/cheese.jpg" },
-			new PizzaSpecial { Name = "Classic Pepperoni", BasePrice = 10.50M, Description = "It's the pizza you grew up with, but Blazing hot!", ImageUrl = "img/pizzas/pepperoni.jpg" }
-		});
-	}
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            // Ambil data spesial pizza dari API
+            specials = await Http.GetFromJsonAsync<List<PizzaSpecial>>("api/Pizza");
+        }
+        catch (Exception ex)
+        {  
+            Console.WriteLine($"Gagal ambil data dari API: {ex.Message}");
+            // Handle error jika pengambilan data gagal
+        }
+    }
+
+    private void ShowConfigureDialog(PizzaSpecial special)
+    {
+        configuringSpecial = special;
+        // StateHasChanged(); // Dipanggil jika ingin memperbarui UI setelah klik.
+    }
 }

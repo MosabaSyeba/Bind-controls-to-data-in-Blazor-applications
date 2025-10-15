@@ -1,4 +1,7 @@
+wwwroot\favicon.ico
+wwwroot\favicon.png
 wwwroot\appsettings.Development.json
 wwwroot\appsettings.json
+C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\wwwroot\favicon.ico
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\wwwroot\appsettings.Development.json
 C:\PemrogramanMobile_640\MyBlazorHybridApp640\MyBlazorHybridApp640.Web.Client\wwwroot\appsettings.json
